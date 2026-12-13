@@ -1,0 +1,9 @@
+/*
+!/index.html
+!/styles.css
+!/assets/
+!/fonts/
+!/play/
+/assets/ChatKit-v4-Voice.mp4
+**/.*
+**/node_modules/
