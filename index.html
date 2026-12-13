@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Kayvan CM — Design portfolio</title>
 <meta name="description" content="Design portfolio of Kayvan CM. Software, apps, and products." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,300..600,50..100&family=Instrument+Serif:ital@0;1&display=swap" />
+<link rel="preload" href="fonts/TimelessSans-SansRegular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/TimelessSerif-RegularItalic.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="styles.css" />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -19,13 +18,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <img class="hero-avatar" src="assets/kayvan.jpg" alt="Kayvan CM" />
+    <img class="hero-avatar" src="assets/kayvan.webp" width="48" height="48" alt="Kayvan CM" />
     <h1>
       Hello, I&rsquo;m Kayvan.<br />
       I design <span class="rot" id="rot">software</span>
     </h1>
     <p class="sub">
-      I build tools that empower humans. Currently designing AI experiences at <strong>Apple</strong>. Curiosity is my superpower.
+      Currently designing AI experiences at <strong>Apple</strong>. Before that, I designed the software <strong>Tesla</strong> used to build the Model&nbsp;3, helped the world&rsquo;s largest biotech manufacturing plant earn FDA approval, and built banking tools that keep your money safe from fraud. Curiosity&nbsp;is&nbsp;my&nbsp;superpower.
     </p>
     <nav class="tab-nav" role="tablist" aria-label="Sections">
       <button class="tab-link active" role="tab" data-tab="work" aria-selected="true">Work</button>
@@ -41,12 +40,13 @@
     <div class="log-scroll">
       <div class="log-track">
 
-        <article class="log-entry" data-color="blue"
-                 style="--preview: url('assets/apple-macbook.jpg');"
+        <article class="log-entry" data-color="blue" data-protected="true"
+                 style="--preview: url('assets/apple-macbook-preview.webp');"
                  data-modal-title="Apple"
-                 data-modal-image="assets/apple-scm-walkthrough.mp4,assets/apple-agent-overview.png,assets/apple-agent-builder.png,assets/apple-voice-transcript.png,assets/apple-agent-comparison.png,assets/apple-agent-metrics.png,assets/applebiz-maps-ads.png,assets/apple-supply-network.png,assets/apple-vendor-detail.png,assets/apple-bom-detail.png"
-                 data-modal-captions="Supply chain walkthrough|Fleet overview with live conversation activity and top-line metrics|Agent builder with natural-language scaffolding and pre-built templates|Voice agent transcript with playback and moment-level actions|Agentic AI performance summary|Agent evaluation dashboard for sentiment and issue tags|Ads on Maps composer with targeting radius and promoted card preview|Global supply network with in-transit shipments to Cupertino|Vendor overview with recent activity, open POs, and account team|BOM structure with component drawer showing sourcing and compliance"
-                 data-modal-body="Product designer at Apple working across AI and developer tools. My work has reached beyond a single team, touching multiple products across Apple and standardizing how internal teams use AI chat.">
+                 data-modal-image="assets/apple-chatkit-launch.mp4,assets/apple-agent-overview.webp,assets/apple-agent-builder.webp,assets/apple-voice-transcript.webp,assets/apple-services-detail.webp,assets/apple-agent-comparison.webp,assets/apple-agent-metrics.webp,assets/applebiz-maps-ads.webp,assets/apple-bom-detail.webp"
+                 data-modal-dimensions="|1800x1007|1800x916|1800x1094|1800x1380|2294x1912|1800x1134|1800x1400|1800x1131"
+                 data-modal-captions="ChatKit launch film|Fleet overview with live conversation activity and top-line metrics|Agent builder with natural-language scaffolding and pre-built templates|Voice agent transcript with playback and moment-level actions|Scheduled automation for running an agent graph, with input parameters and run history|Agentic AI performance summary|Agent evaluation dashboard for sentiment and issue tags|Ads on Maps composer with targeting radius and promoted card preview|BOM structure with component drawer showing sourcing and compliance"
+                 data-modal-body="I design agentic experiences at Apple. My work spans AI and developer tools, including how internal teams interact with AI agents.">
           <div class="log-entry-body">
             <div class="log-entry-head">
               <div class="log-project">Apple</div>
@@ -59,11 +59,12 @@
         </article>
 
         <article class="log-entry" data-color="rust"
-                 style="--preview: url('assets/blueprint-car.jpg');"
+                 style="--preview: url('assets/blueprint-car-preview.webp');"
                  data-modal-title="Tesla"
-                 data-modal-image="assets/tesla-station-operator.png,assets/tesla-parts-catalog.png,assets/tesla-part-detail.png,assets/tesla-market-drawer.png"
+                 data-modal-image="assets/tesla-station-operator.webp,assets/tesla-parts-catalog.webp,assets/tesla-part-detail.webp,assets/tesla-market-drawer.webp"
+                 data-modal-dimensions="1800x1125|1800x813|1800x1097|1800x1798"
                 data-modal-captions="Factory station, operator view for the production line|Parts catalog browsed by vehicle program|Part dossier with engineering drawing and regulatory compliance|Market filing drawer, approval status by region"
-                 data-modal-body="Product designer at Tesla working on internal tools for supply chain, manufacturing, and engineering, plus the consumer-facing parts catalog. I designed for operators on the production line, buyers coordinating with suppliers, engineers running compliance and homologation across global markets, and owners browsing replacement parts for their vehicle.">
+                 data-modal-body="I designed manufacturing software at Tesla that helps teams build cars. My work supported operators on the production line and the supply chain and engineering workflows behind vehicle production.">
           <div class="log-entry-body">
             <div class="log-entry-head">
               <div class="log-project">Tesla</div>
@@ -76,11 +77,12 @@
         </article>
 
         <article class="log-entry" data-color="teal"
-                 style="--preview: url('assets/arsenalbio.png'); --preview-fit: contain; --preview-bg: #ffffff;"
+                 style="--preview: url('assets/arsenalbio-preview.webp'); --preview-fit: contain; --preview-bg: #ffffff;"
                  data-modal-title="ArsenalBio"
-                 data-modal-image="assets/arsenalbio-workflow.png,assets/arsenalbio-schedule.png,assets/arsenalbio-sop.png"
+                 data-modal-image="assets/arsenalbio-workflow.webp,assets/arsenalbio-schedule.webp,assets/arsenalbio-sop.webp"
+                 data-modal-dimensions="1800x951|1800x1053|1800x1119"
                  data-modal-captions="Autologous cell therapy workflow, from patient apheresis to infusion|Manufacturing schedule with gated checklists from patient consent to infusion|GMP document retention with e-sign approvals and revision history"
-                 data-modal-body="Product designer at Arsenal Biosciences, a clinical-stage cell therapy company. Designed the manufacturing platform operators use to plan cell therapy runs across suites and equipment, with each run threading its own gated checklist from patient consent to infusion.">
+                 data-modal-body="I designed software at ArsenalBio that helps teams create cancer therapeutics. The platform supports cell therapy manufacturing, from planning production runs to guiding operators through manufacturing workflows.">
           <div class="log-entry-body">
             <div class="log-entry-head">
               <div class="log-project">ArsenalBio</div>
@@ -93,10 +95,11 @@
         </article>
 
         <article class="log-entry" data-color="paper"
-                 style="--preview: url('assets/ascii-hands.jpg');"
+                 style="--preview: url('assets/ascii-hands-preview.webp');"
                  data-modal-title="Side Projects"
-                 data-modal-image="assets/notch-buddy.mov,shader:thinking-orbs-pills,assets/sideproj-kiln.png,assets/sideproj-kiln-recipe.png,assets/sideproj-rasterkit.png"
-                 data-modal-captions="Notch Buddy, a pixel Apple that lives in the MacBook notch and reacts to Claude Code activity|Thinking orbs, a set of loading indicators built with WebGL fragment shaders|Semiconductor fab control plane with wafer defect maps and lot travelers|Recipe flow diagram with live lot positions and holds|RasterKit, a text-pattern studio that turns repeated glyphs into density-mapped art"
+                 data-modal-image="assets/notch-buddy.mov,shader:thinking-orbs-pills,assets/sideproj-northstar.jpg,assets/sideproj-kiln.webp,assets/sideproj-rasterkit.webp"
+                 data-modal-dimensions="||1800x1009|1800x649|1800x1125"
+                 data-modal-captions="Notch Buddy, a pixel Apple that lives in the MacBook notch and reacts to Claude Code activity|Thinking orbs, a set of loading indicators built with WebGL fragment shaders|Northstar, a patient-first way to find clinical studies, written in plain language and built on live ClinicalTrials.gov data|Semiconductor fab control plane with wafer defect maps and lot travelers|RasterKit, a text-pattern studio that turns repeated glyphs into density-mapped art"
                  data-modal-body="Small experiments outside company work. Notch Buddy is a tiny macOS app that puts a pixel Apple in the MacBook notch. It wakes up, walks, and waves as Claude Code runs tools, adding a bit of ambient status to something that's usually silent."
                  data-modal-link="https://github.com/KayvanCM/notchbuddy"
                  data-modal-link-label="View Notch Buddy on GitHub">
@@ -163,22 +166,42 @@
   </section>
 </main>
 
-<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+<dialog class="modal" id="modal" aria-labelledby="modal-title" aria-describedby="modal-desc">
   <div class="modal-backdrop" data-close></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="Close">&times;</button>
-    <div class="modal-media">
-      <img id="modal-image" src="" alt="" />
-    </div>
+  <div class="modal-panel" tabindex="-1">
+    <button class="modal-close" data-close aria-label="Close project preview">&times;</button>
     <div class="modal-body">
-      <h3 class="modal-title" id="modal-title"></h3>
+      <h2 class="modal-title" id="modal-title"></h2>
       <p class="modal-desc" id="modal-desc"></p>
       <div class="modal-link-wrap" id="modal-link-wrap"></div>
     </div>
+    <div class="modal-media"></div>
   </div>
-</div>
+</dialog>
+
+<dialog class="modal gate-modal" id="gate-modal" aria-labelledby="gate-title">
+  <div class="modal-backdrop" data-gate-close></div>
+  <div class="modal-panel gate-panel">
+    <button class="modal-close" data-gate-close aria-label="Close">&times;</button>
+    <form class="gate-form" id="gate-form">
+      <h3 class="gate-title" id="gate-title">This section is protected</h3>
+      <p class="gate-desc">Enter the password to view this work.</p>
+      <input class="gate-input" id="gate-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Password" />
+      <p class="gate-error" id="gate-error" hidden>That password isn&rsquo;t right.</p>
+      <button class="gate-submit" type="submit">Unlock</button>
+    </form>
+  </div>
+</dialog>
 
 <script>
+  // Dev convenience: a cache-busting "?t=" reload clears any gate unlock so
+  // the password prompt is testable without hunting for a fresh tab. Real
+  // visitor URLs never carry this param, so it doesn't affect them.
+  if (new URLSearchParams(location.search).has('t')) {
+    Object.keys(sessionStorage).forEach((k) => {
+      if (k.startsWith('portfolio:unlocked:')) sessionStorage.removeItem(k);
+    });
+  }
   // Rotating word with typewriter feel: hold, delete char-by-char, type next.
   (() => {
     const el = document.getElementById('rot');
@@ -230,18 +253,22 @@
   (() => {
     const modal = document.getElementById('modal');
     if (!modal) return;
-    const img = document.getElementById('modal-image');
     const titleEl = document.getElementById('modal-title');
     const descEl = document.getElementById('modal-desc');
     const linkWrap = document.getElementById('modal-link-wrap');
-    const mediaEl = img.parentElement;
+    const mediaEl = modal.querySelector('.modal-media');
     const panelEl = modal.querySelector('.modal-panel');
     let lastFocus = null;
+    let previousOverflow = '';
 
-    function open(entry) {
+    function open(entry, viaKeyboard = false) {
+      if (modal.open) return;
+      lastFocus = document.activeElement;
+      previousOverflow = document.body.style.overflow;
       const raw = entry.dataset.modalImage || '';
       const urls = raw.split(',').map(s => s.trim()).filter(Boolean);
       const captions = (entry.dataset.modalCaptions || '').split('|').map(s => s.trim());
+      const dimensions = (entry.dataset.modalDimensions || '').split('|');
       const alt = entry.dataset.modalTitle || '';
       // Clear the media container and rebuild
       mediaEl.innerHTML = '';
@@ -262,7 +289,7 @@
           const name = u.replace(/^shader:/i, '');
           const mountFn = window['mount' + name.split('-').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join('')];
           // Defer mount until the wrapper is in the DOM so children can measure.
-          requestAnimationFrame(() => { if (typeof mountFn === 'function') mountFn(el); });
+          requestAnimationFrame(() => { if (el.isConnected && modal.open && typeof mountFn === 'function') mountFn(el); });
         } else if (isIframe) {
           // Live self-contained prototype embedded at gallery scale instead
           // of full viewport.
@@ -282,8 +309,19 @@
           el.setAttribute('playsinline', '');
         } else {
           el = document.createElement('img');
+          const [width, height] = (dimensions[i] || '').split('x').map(Number);
+          if (width && height) {
+            el.width = width;
+            el.height = height;
+            if (width > 960 && u.endsWith('.webp')) {
+              el.srcset = `${u.replace(/\.webp$/, '-960.webp')} 960w, ${u} ${width}w`;
+              el.sizes = '(max-width: 720px) calc(100vw - 80px), (max-width: 1296px) calc(100vw - 208px), 1088px';
+            }
+          }
+          el.loading = i === 0 ? 'eager' : 'lazy';
+          el.decoding = 'async';
           el.src = u;
-          el.alt = alt;
+          el.alt = captions[i] || alt;
         }
         figure.appendChild(el);
         if (captions[i]) {
@@ -306,26 +344,28 @@
         a.textContent = entry.dataset.modalLinkLabel || 'View on GitHub';
         linkWrap.appendChild(a);
       }
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
+      // Native modal dialogs move focus inside and make the page behind them inert.
+      modal.showModal();
+      // showModal focuses the close button, which draws its keyboard ring if
+      // the last input was a keypress (including typing the gate password).
+      // Mouse opens park focus on the panel instead; Tab still reaches close.
+      if (!viaKeyboard && panelEl) panelEl.focus({ preventScroll: true });
       if (panelEl) {
         panelEl.scrollTop = 0;
         requestAnimationFrame(() => updateHasMore());
       }
-      lastFocus = document.activeElement;
-      // Don't autofocus the close button — that triggers the focus ring on open.
-      // Keyboard users can still Tab to it or press Esc to dismiss.
     }
     function close() {
-      modal.classList.remove('open');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+      modal.close();
+    }
+    modal.addEventListener('close', () => {
+      document.body.style.overflow = previousOverflow;
+      if (lastFocus?.isConnected && typeof lastFocus.focus === 'function') lastFocus.focus({ preventScroll: true });
       // Drop any live iframe/shader mounts so a WebGL context doesn't keep
       // rendering after the modal is closed.
       mediaEl.innerHTML = '';
-    }
+    });
 
     function updateHasMore() {
       if (!panelEl) return;
@@ -336,6 +376,58 @@
     if (panelEl) {
       panelEl.addEventListener('scroll', updateHasMore, { passive: true });
       window.addEventListener('resize', updateHasMore);
+    }
+
+    // Password gate for protected entries (client-side only — a light
+    // deterrent, not real security, since the password ships in this file).
+    const GATE_PASSWORD = 'HelloWorld!';
+    const gateModal = document.getElementById('gate-modal');
+    const gateForm = document.getElementById('gate-form');
+    const gateInput = document.getElementById('gate-input');
+    const gateError = document.getElementById('gate-error');
+    let pendingEntry = null;
+
+    function isUnlocked(entry) {
+      return sessionStorage.getItem('portfolio:unlocked:' + entry.dataset.modalTitle) === '1';
+    }
+    function openGate(entry) {
+      pendingEntry = entry;
+      gateError.hidden = true;
+      gateInput.value = '';
+      gateModal.showModal();
+      requestAnimationFrame(() => gateInput.focus());
+    }
+    function closeGate() {
+      if (gateModal.open) gateModal.close();
+      pendingEntry = null;
+    }
+    function requestOpen(entry, viaKeyboard) {
+      if (entry.dataset.protected === 'true' && !isUnlocked(entry)) {
+        openGate(entry);
+        return;
+      }
+      open(entry, viaKeyboard);
+    }
+    if (gateForm) {
+      gateForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!pendingEntry) return;
+        if (gateInput.value === GATE_PASSWORD) {
+          sessionStorage.setItem('portfolio:unlocked:' + pendingEntry.dataset.modalTitle, '1');
+          const entry = pendingEntry;
+          closeGate();
+          open(entry);
+        } else {
+          gateError.hidden = false;
+          gateInput.focus();
+          gateInput.select();
+        }
+      });
+    }
+    if (gateModal) {
+      gateModal.querySelectorAll('[data-gate-close]').forEach((el) => {
+        el.addEventListener('click', closeGate);
+      });
     }
 
     document.querySelectorAll('.log-stack, .log-entry-body').forEach((btn) => {
@@ -349,21 +441,45 @@
           if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
             const entry = btn.closest('.log-entry');
-            if (entry) open(entry);
+            if (entry) requestOpen(entry, true);
           }
         });
       }
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (e) => {
         const entry = btn.closest('.log-entry');
-        if (entry) open(entry);
+        // detail is 0 when a <button> is activated with Enter/Space.
+        if (entry) requestOpen(entry, e.detail === 0);
       });
     });
     modal.querySelectorAll('[data-close]').forEach((el) => {
       el.addEventListener('click', close);
     });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('open')) close();
+    // Keep Tab cycling through the preview instead of jumping to browser chrome.
+    // The native dialog also prevents any background page controls receiving focus.
+    modal.addEventListener('keydown', (e) => {
+      if (e.key !== 'Tab') return;
+      const focusable = [...modal.querySelectorAll('button, a[href], input, select, textarea, iframe, [tabindex]')]
+        .filter(el => el.tabIndex >= 0 && !el.disabled && el.getClientRects().length > 0);
+      if (!focusable.length) return;
+      const current = focusable.indexOf(document.activeElement);
+      const next = e.shiftKey
+        ? (current <= 0 ? focusable.length - 1 : current - 1)
+        : (current + 1) % focusable.length;
+      e.preventDefault();
+      focusable[next].focus();
     });
+    // Escape uses the dialog's native cancel behavior; all dismissal paths
+    // share the close event above for focus restoration and media cleanup.
+
+    // Dev convenience: "?showgate=Apple" opens that entry's password gate
+    // immediately on load, no click needed, ignoring any prior unlock —
+    // for previewing the gate itself regardless of session state.
+    const showgate = new URLSearchParams(location.search).get('showgate');
+    if (showgate) {
+      const target = Array.from(document.querySelectorAll('.log-entry'))
+        .find((e) => e.dataset.modalTitle === showgate);
+      if (target) openGate(target);
+    }
   })();
   // Log scrubber: highlight the tick nearest to viewport center, click to scroll.
   (() => {

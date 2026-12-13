@@ -5,6 +5,16 @@ img, svg, video, canvas { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 
+/* ── Fonts (Timeless, self-hosted; license in fonts/) ──── */
+@font-face { font-family: "Timeless Sans"; src: url("fonts/TimelessSans-SansRegular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Timeless Sans"; src: url("fonts/TimelessSans-SansRegularItalic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Timeless Sans"; src: url("fonts/TimelessSans-SansMedium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Timeless Sans"; src: url("fonts/TimelessSans-SansSemibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Timeless Sans"; src: url("fonts/TimelessSans-SansBold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Timeless Serif"; src: url("fonts/TimelessSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Timeless Serif"; src: url("fonts/TimelessSerif-RegularItalic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Timeless Serif"; src: url("fonts/TimelessSerif-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
 /* ── Tokens ────────────────────────────────────────────── */
 :root {
   --bg:        #FFFFFF;
@@ -14,7 +24,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   --hairline:  rgba(0, 0, 0, 0.08);
   --tile-bg:   #f5f5f7;
 
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+  --font-serif: "Timeless Serif", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Timeless Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
                Helvetica, Arial, sans-serif;
 
   --max:       1120px;
@@ -104,10 +115,11 @@ body {
   50%      { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.04); }
 }
 .hero h1 {
-  font-size: clamp(22px, 3.2vw, 36px);
-  line-height: 1.05;
-  letter-spacing: -0.028em;
-  font-weight: 600;
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 3.6vw, 40px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  font-weight: 500;
   max-width: none;
 }
 .hero .rot {
@@ -133,8 +145,8 @@ body {
 }
 .hero .sub {
   margin-top: 22px;
-  max-width: 52ch;
-  font-size: clamp(16px, 1.7vw, 18px);
+  max-width: 60ch;
+  font-size: 16px;
   color: var(--fg-mute);
   line-height: 1.5;
 }
@@ -392,10 +404,8 @@ body {
   z-index: 1;
 }
 .hero-eyebrow {
-  font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
+  font-family: var(--font-serif);
   font-style: italic;
-  font-optical-sizing: auto;
-  font-variation-settings: "SOFT" 60;
   font-size: 15px;
   color: var(--fg-mute);
   letter-spacing: 0.01em;
@@ -687,11 +697,9 @@ body {
 
 .fan-title {
   margin-top: 10px;
-  font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
-  font-optical-sizing: auto;
+  font-family: var(--font-serif);
   font-size: clamp(15px, 1.5vw, 20px);
-  font-weight: 450;
-  font-variation-settings: "SOFT" 60;
+  font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.015em;
 }
@@ -760,9 +768,7 @@ body {
   margin-bottom: 8px;
 }
 .work-item-title {
-  font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
-  font-optical-sizing: auto;
-  font-variation-settings: "SOFT" 60;
+  font-family: var(--font-serif);
   font-size: clamp(26px, 3.2vw, 40px);
   font-weight: 500;
   letter-spacing: -0.015em;
@@ -857,7 +863,7 @@ body {
     left: 50%;
     transform: translateX(-50%);
     margin-top: 380px;
-    font-family: "Fraunces", Georgia, serif;
+    font-family: var(--font-serif);
     font-style: italic;
     font-size: 13px;
     color: var(--fg-mute);
@@ -955,10 +961,9 @@ main { display: flex; flex-direction: column; flex: 1; }
   max-width: 20ch;
 }
 .log-title em {
-  font-family: "Fraunces", serif;
+  font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
-  font-variation-settings: "SOFT" 60;
 }
 .log-lede {
   margin-top: 20px;
@@ -1070,10 +1075,10 @@ main { display: flex; flex-direction: column; flex: 1; }
 .log-glyph[data-color="teal"]  { background: #2FA598; }
 .log-glyph[data-color="ink"]   { background: #131313; }
 .log-project {
-  font-family: var(--font-sans);
-  font-weight: 500;
-  font-size: clamp(24px, 2.6vw, 30px);
-  letter-spacing: -0.02em;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(26px, 2.8vw, 32px);
+  letter-spacing: -0.01em;
   line-height: 1;
 }
 .log-desc {
@@ -1284,8 +1289,18 @@ main { display: flex; flex-direction: column; flex: 1; }
   align-items: center;
   justify-content: center;
   padding: clamp(12px, 4vw, 48px);
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg);
+  overflow: hidden;
 }
-.modal.open { display: flex; }
+.modal[open] { display: flex; }
+.modal::backdrop { background: transparent; }
 .modal-backdrop {
   position: absolute;
   inset: 0;
@@ -1306,6 +1321,7 @@ main { display: flex; flex-direction: column; flex: 1; }
   overflow-y: auto;
   box-shadow: 0 30px 80px -20px rgba(0,0,0,0.4);
   animation: modal-rise 380ms cubic-bezier(.22, 1.1, .36, 1);
+  outline: none;
 }
 .modal-panel.has-more::after {
   content: '';
@@ -1341,17 +1357,18 @@ main { display: flex; flex-direction: column; flex: 1; }
   place-items: center;
   z-index: 4;
   cursor: pointer;
-  outline: none;
   -webkit-tap-highlight-color: transparent;
   transition: color 160ms ease, transform 160ms ease, background-color 160ms ease;
 }
 .modal-close:hover { color: var(--fg); transform: scale(1.08); background: rgba(255, 255, 255, 0.95); }
-.modal-close:focus,
-.modal-close:focus-visible { outline: none; box-shadow: none; }
+.modal-close:focus-visible {
+  outline: 3px solid #245fbe;
+  outline-offset: 3px;
+}
 .modal-media {
   background: var(--tile-bg);
   overflow: hidden;
-  border-radius: 22px 22px 0 0;
+  border-radius: 0 0 22px 22px;
   padding: clamp(32px, 7vw, 96px) clamp(20px, 4.5vw, 56px) clamp(24px, 4.5vw, 56px);
   display: flex;
   flex-direction: column;
@@ -1475,10 +1492,12 @@ main { display: flex; flex-direction: column; flex: 1; }
 .dot-sq:first-child { margin-left: 0.12em; }
 .modal-body {
   padding: clamp(20px, 4vw, 40px);
+  padding-right: max(64px, 4vw);
 }
 .modal-link-wrap {
   margin-top: 24px;
 }
+.modal-link-wrap:empty { display: none; }
 .modal-link {
   display: inline-flex;
   align-items: center;
@@ -1498,16 +1517,20 @@ main { display: flex; flex-direction: column; flex: 1; }
   border-color: rgba(0, 0, 0, 0.2);
   outline: none;
 }
+.modal-link:focus-visible {
+  outline: 3px solid #245fbe;
+  outline-offset: 3px;
+}
 .modal-link::after {
   content: '↗';
   font-size: 13px;
   color: var(--fg-mute);
 }
 .modal-title {
-  font-family: var(--font-sans);
-  font-weight: 600;
-  font-size: clamp(28px, 3.5vw, 40px);
-  letter-spacing: -0.025em;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(30px, 3.8vw, 44px);
+  letter-spacing: -0.015em;
   line-height: 1.1;
   margin-bottom: 14px;
 }
@@ -1525,3 +1548,69 @@ main { display: flex; flex-direction: column; flex: 1; }
   from { opacity: 0; transform: translateY(20px) scale(0.98); }
   to   { opacity: 1; transform: translateY(0) scale(1); }
 }
+
+/* ── Password gate ─────────────────────────────────────── */
+.gate-panel {
+  max-width: 380px;
+  padding: clamp(32px, 6vw, 44px) clamp(24px, 5vw, 36px);
+}
+.gate-panel .modal-close {
+  position: absolute;
+  float: none;
+  margin: 0;
+  top: 14px;
+  right: 14px;
+}
+.gate-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+}
+.gate-title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+.gate-desc {
+  font-size: 14px;
+  color: var(--fg-mute);
+  margin: 0 0 20px;
+}
+.gate-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: var(--font-sans);
+  color: var(--fg);
+  background: var(--bg);
+  outline: none;
+  transition: border-color 160ms ease;
+}
+.gate-input:focus { border-color: rgba(0, 0, 0, 0.4); }
+.gate-error {
+  font-size: 13px;
+  color: #d33;
+  margin: 10px 0 0;
+  text-align: left;
+}
+.gate-submit {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--fg);
+  color: var(--bg);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+.gate-submit:hover { opacity: 0.85; }
+.gate-submit:active { transform: scale(0.98); }
+
